@@ -123,3 +123,4 @@ No. The plugin runs at the host session rate and does not resample on its own. M
 Slate Digital and Virtual Console Collection are trademarks of Slate Digital. Windows is a trademark of Microsoft. Plugin formats, install paths, and module behavior follow the vendor's current release and may change between versions.
 
 <!-- m:9c3c407b51 -->
+
